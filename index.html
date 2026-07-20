@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="_css/form.css">
+    <style>
+        @import url(https://themes.googleusercontent.com/fonts/css?kit=fpjTOVmNbO4Lz34iLyptLa_DziUyathawBQBNSDnCLOLGqR8UOXRbCO2tKOpJqEX);ol{margin:0;padding:0}tabletd,table th{padding:0}
+    </style>
+    <title>Formulário de Comunicado ao Prescritor</title>
+</head>
+<body>
+    <div id="interface">
+        <img src="_img/topo-novo.jpg" height="160px" class="imagem-direita">
+        <header id="cabecalho">
+            <h1>Formulário de Comunicado ao Prescritor</h1>
+            <div id="opcoes">
+                <p><strong>Prezado(a) prescritor(a):</strong></p><br>
+            <p><strong>Referente a prescrição</strong></p><br>
+            <p>Esta prescrição está em desacordo com a legislação vigente (Lei Federal nº 5.991/73, RDC Anvisa 471/2021 e/ou Portaria SVS/MS n° 344/98 e atualizações). Pedimos a gentileza de considerar as observações assinaladas abaixo:</p><br>
+            <form  id="formulario">
+                <label for="radio">
+                    <input type="radio" id="naoidpa" name="naoidpa" value="naoidpa">
+                    <label for="naoidpa"> Não consta identificação do paciente</label>
+                </label><br>
+                <label for="radio">
+                    <input type="radio" id="naoidpa" name="naoidpa" value="naoidpa">
+                    <label for="naoidpa"> Não consta identificação da unidade emitente</label>
+                </label><br>
+                <label for="radio">
+                    <input type="radio" id="naoidpa" name="naoidpa" value="naoidpa">
+                    <label for="naoidpa"> Não consta o endereço do emitente</label>
+                </label><br>
+                <label for="">
+                    <input type="radio" id="naoidpa" name="naoidpa" value="naoidpa">
+                    <label for="naoidpa"> Não consta identificação do prescritor</label>
+                </label><br>
+                <label for="">
+                    <input type="radio" id="naoidpa" name="naoidpa" value="naoidpa">
+                    <label for="naoidpa"> Constam dois prescritores distintos</label>
+                </label><br>
+                <label for="">
+                    <input type="radio" id="naoidpa" name="naoidpa" value="naoidpa">
+                    <label for="naoidpa"> Validade da prescrição expirada</label>
+                </label><br>
+                <label for="">
+                    <input type="radio" id="naoidpa" name="naoidpa" value="naoidpa">
+                    <label for="naoidpa"> Prescrição ilegível</label>
+                </label><br>
+                <label for="">
+                    <input type="radio" id="naoidpa" name="naoidpa" value="naoidpa">
+                    <label for="naoidpa"> Prescrição com rasuras e/ou emendas</label>
+                </label><br>
+                <label for="">
+                    <input type="radio" id="naoidpa" name="naoidpa" value="naoidpa">
+                    <label for="naoidpa"> Não apresentou segunda via (Portaria SVS/MS n° 344/98; RDC Anvisa 471/2021)</label>
+                </label><br>
+                <label for="">
+                    <input type="radio" id="naoidpa" name="naoidpa" value="naoidpa">
+                    <label for="naoidpa"> Não consta dosagem ou concentração do medicamento</label>
+                </label><br>
+                <label for="">
+                    <input type="radio" id="naoidpa" name="naoidpa" value="naoidpa">
+                    <label for="naoidpa"> Não consta tempo de duração do tratamento ou quantidade do medicamento</label>
+                </label><br>
+                <label for="">
+                    <input type="radio" id="naoidpa" name="naoidpa" value="naoidpa">
+                    <label for="naoidpa"> Não consta a forma farmacêutica</label>
+                </label><br>
+                <label for="">
+                    <input type="radio" id="naoidpa" name="naoidpa" value="naoidpa">
+                    <label for="naoidpa"> Não consta ou posologia está incompleta</label>
+                </label><br>
+                <label for="">
+                    <input type="radio" id="naoidpa" name="naoidpa" value="naoidpa">
+                    <label for="naoidpa"> Constam duas posologias distintas</label>
+                </label><br>
+                <label for="">
+                    <input type="radio" id="naoidpa" name="naoidpa" value="naoidpa">
+                    <label for="naoidpa"> Dose acima da máxima recomendada</label>
+                </label><br>
+                <label for="">
+                    <input type="radio" id="naoidpa" name="naoidpa" value="naoidpa">
+                    <label for="naoidpa"> Contém antimicrobiano e substância controlada na mesma prescrição (Art.8° RDC 471/2021)</label>
+                </label><br>
+                <label for="">
+                    <input type="radio" id="naoidpa" name="naoidpa" value="naoidpa">
+                    <label for="naoidpa"> Medicamento não consta na REMUME</label>
+                </label><br>
+                <label for="">
+                    <input type="radio" id="naoidpa" name="naoidpa" value="naoidpa">
+                    <label for="naoidpa"> Outro:&nbsp;<input type="com" id="nome" name="ComAd" contenteditable="true" placeholder="Outro motivo não especificado." size="95pt">&nbsp;</label>
+                </label><br>
+            </form>
+            </div><br>
+            <div id="form">
+                <p>Comentário Adicional:&nbsp;
+                    <textarea id="mensagem" name="mensagem" rows="3" cols="83" placeholder="Digite sua mensagem aqui..."></textarea>&nbsp;
+                </p>
+            <p>Nome do Profissional (Farmácia):&nbsp;<input type="prof" id="nome" name="ComAd" contenteditable="true" placeholder="Proficional">&nbsp;
+                <label for="menu">Unidade:</label>
+                <select id="menu" name="menu">
+                    <option value="opicao1">PEDRO IZZO</option>
+                    <option value="opicao2">DRA ELISABETE IZILDA DULEBA</option>
+                    <option value="opicao3">DRA KATIA KOHLER</option>
+                    <option value="opicao4">PASTOR JOSÉ ROBERTO ROSSI</option>
+                    <option value="opicao5"></option>
+                </select></p><br><br>
+            <p>Assinatura do profissional (Farmácia): _______________________________________<p>
+            </div><br>
+            <p class="data-corrente">
+                Data: <span id="data"></span>
+            </p>
+            <script>
+                // Cria um objeto de data
+                var data = new Date();
+        
+                // Obtém a data no formato DD/MM/YYYY
+                var dia = data.getDate();
+                var mes = data.getMonth() + 1; // Lembre-se que os meses começam do 0
+                var ano = data.getFullYear();
+        
+                // Formata a data no formato desejado
+                var dataFormatada = dia + '/' + mes + '/' + ano;
+        
+                // Exibe a data no parágrafo com o id "data"
+                document.getElementById('data').innerText = dataFormatada;
+            </script>        
+        </header>
+        <div>
+            <img src="_img/barra-novo.jpg" height="160px"  class="imagem-esquerda">
+            <br><br>
+        </div>
+        
+    </div>
+ 
+</body>
+</html>
